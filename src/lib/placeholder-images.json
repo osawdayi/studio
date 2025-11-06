@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "player1",
+      "description": "Avatar for Player 1",
+      "imageUrl": "https://images.unsplash.com/photo-1645763341075-663e2237018d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxheWVyJTIwYXZhdGFyfGVufDB8fHx8MTc2MjQ1MjIwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player2",
+      "description": "Avatar for Player 2",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1557250028-69f1fcb3d82c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player3",
+      "description": "Avatar for Player 3",
+      "imageUrl": "https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player4",
+      "description": "Avatar for Player 4",
+      "imageUrl": "https://images.unsplash.com/photo-1669605140640-d5908ffe8524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player5",
+      "description": "Avatar for Player 5",
+      "imageUrl": "https://images.unsplash.com/photo-1645763341075-663e2237018d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxheWVyJTIwYXZhdGFyfGVufDB8fHx8MTc2MjQ1MjIwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player6",
+      "description": "Avatar for Player 6",
+      "imageUrl": "https://images.unsplash.com/photo-1718056514261-bb037cfe6ddd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player7",
+      "description": "Avatar for Player 7",
+      "imageUrl": "https://images.unsplash.com/photo-1669605140640-d5908ffe8524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "player8",
+      "description": "Avatar for Player 8",
+      "imageUrl": "https://images.unsplash.com/photo-1660958822033-123215ae35fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwbGF5ZXIlMjBhdmF0YXJ8ZW58MHx8fHwxNzYyNDUyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "player avatar"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1599566147214-ce487862ea4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MjQyMTc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    }
+  ]
 }
